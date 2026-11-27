@@ -62,11 +62,10 @@
           "name": "wutong-yu-blog",
           "intro": "全栈&Agent 开发和我的随想",
           "link": "https://wutongyu.site",
-          "avatar": "https://wutongyu.site/cat-icon.svg"
+          "avatar": "https://github.com/wutongyuonce.png"
         },
         {
           "name": "miuo’s blog",
-          "intro": "记录文章、笔记、实验和暂时不想丢掉的内容",
           "link": "https://miuo.me/",
           "avatar": "https://miuo.me/avatar.avif"
         },
@@ -78,7 +77,6 @@
         },
         {
           "name": "xf_blog",
-          "intro": "立志用 cloudflare workers，GitHub pages 和 vercel 做出整个互联网的 up（虽然不会成功",
           "link": "https://xfcnl.github.io",
           "avatar": "https://avatars.githubusercontent.com/u/201362257?v=4"
         },
